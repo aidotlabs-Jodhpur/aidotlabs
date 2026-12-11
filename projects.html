@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI.LABS - Our Work & Projects</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=4.6">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="navbar-container">
+            <a href="index.html" class="logo-link">
+                <div class="logo-container">
+                    <div class="logo-image">
+                        <img src="images/logo.png" alt="AI.LABS Logo">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main"><span class="logo-ai">AI.</span><span class="logo-labs">LABS</span></span>
+                        <span class="logo-sub">Powered by RoboAI Hub</span>
+                    </div>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="student-work.html">Student Work</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#our-labs">Our Labs</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Projects Carousel Section ("Built. Tested. Taught.") -->
+        <section class="projects-carousel-section" id="projects" style="min-height: calc(100vh - 80px); display: flex; align-items: center; padding: 100px 24px 110px 24px;">
+            <!-- Background Decorative Technology Waves & Grid -->
+            <div class="projects-bg-wave-left"></div>
+            <div class="projects-bg-wave-right"></div>
+            <div class="projects-dot-grid-left"></div>
+            <div class="projects-dot-grid-right"></div>
+
+            <div class="projects-carousel-container" style="width: 100%;">
+                <!-- Section Header -->
+                <div class="projects-header">
+                    <div class="projects-sublabel">
+                        <span class="sublabel-dash"></span>
+                        <span>OUR WORK, REAL IMPACT.</span>
+                        <span class="sublabel-dash"></span>
+                    </div>
+                    <h1 class="projects-title">
+                        Built. <span class="highlight-blue">Tested.</span> Taught.
+                    </h1>
+                    
+                    <!-- Tagline Pill -->
+                    <div class="projects-tagline-pill">
+                        <div class="tagline-icon-box">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <span class="tagline-divider"></span>
+                        <span class="tagline-text">Real students. Real projects. <strong class="tagline-blue">Real technology.</strong></span>
+                    </div>
+                </div>
+
+                <!-- Carousel Wrapper -->
+                <div class="projects-carousel-wrapper">
+                    <!-- Navigation Arrow: Previous -->
+                    <button class="carousel-arrow-btn prev-btn" id="projCarouselPrev" aria-label="Previous Projects">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <!-- Carousel Viewport / Track -->
+                    <div class="projects-viewport" id="projCarouselViewport">
+                        <div class="projects-track" id="projCarouselTrack">
+                            <!-- Card 1: AI Vision & Object Detection -->
+                            <div class="project-slide-card" data-index="0">
+                                <div class="project-slide-img-box">
+                                    <img src="images/ai-vision-bot.jpg" alt="AI Vision & Object Detection" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Vision & Object Detection</h3>
+                                            <p class="project-subtitle">Real-Time Computer Vision</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">OpenCV</span>
+                                        <span class="project-tag">YOLO</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2: Sign Language Interpreter -->
+                            <div class="project-slide-card" data-index="1">
+                                <div class="project-slide-img-box">
+                                    <img src="images/sign-language.jpg" alt="Sign Language Interpreter" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-hands-asl-interpreting"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">Sign Language Interpreter</h3>
+                                            <p class="project-subtitle">AI-Based Hand Gesture Recognition</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">MediaPipe</span>
+                                        <span class="project-tag">Machine Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3: AI Voice Assistant -->
+                            <div class="project-slide-card" data-index="2">
+                                <div class="project-slide-img-box">
+                                    <img src="images/gallery-coding.jpg" alt="AI Voice Assistant" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-microphone-lines"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Voice Assistant</h3>
+                                            <p class="project-subtitle">Speech Recognition & Natural Language Processing</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">Speech Recognition</span>
+                                        <span class="project-tag">NLP</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 4: AI-Powered Smart Classroom -->
+                            <div class="project-slide-card" data-index="3">
+                                <div class="project-slide-img-box">
+                                    <img src="images/gallery-ai-lab.jpg" alt="AI-Powered Smart Classroom" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-chalkboard-user"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI-Powered Smart Classroom</h3>
+                                            <p class="project-subtitle">Intelligent Learning Technology</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">AI</span>
+                                        <span class="project-tag">Computer Vision</span>
+                                        <span class="project-tag">IoT</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 5: Face Detection & Recognition -->
+                            <div class="project-slide-card" data-index="4">
+                                <div class="project-slide-img-box">
+                                    <img src="images/smart-attendance.jpg" alt="Face Detection & Recognition" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-user-check"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">Face Detection & Recognition</h3>
+                                            <p class="project-subtitle">Real-Time Face Detection</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">OpenCV</span>
+                                        <span class="project-tag">Machine Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 6: AI Chatbot / AI Tutor -->
+                            <div class="project-slide-card" data-index="5">
+                                <div class="project-slide-img-box">
+                                    <img src="images/ai-tutor.jpg" alt="AI Chatbot / AI Tutor" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-robot"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Chatbot / AI Tutor</h3>
+                                            <p class="project-subtitle">Interactive AI Learning Assistant</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">NLP</span>
+                                        <span class="project-tag">LLM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Arrow: Next -->
+                    <button class="carousel-arrow-btn next-btn" id="projCarouselNext" aria-label="Next Projects">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Pagination Dots -->
+                <div class="projects-pagination" id="projCarouselPagination">
+                    <button class="pagination-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="pagination-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="pagination-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    <button class="pagination-dot" data-slide="3" aria-label="Go to slide 4"></button>
+                    <button class="pagination-dot" data-slide="4" aria-label="Go to slide 5"></button>
+                    <button class="pagination-dot" data-slide="5" aria-label="Go to slide 6"></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Global Professional Footer -->
+        <footer class="site-footer">
+            <!-- Main 4-Column Footer -->
+            <div class="footer-main-container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand -->
+                    <div class="footer-col footer-col-brand">
+                        <a href="index.html" class="footer-logo-link">
+                            <div class="logo-container">
+                                <div class="logo-image">
+                                    <img src="images/logo.png" alt="AI.LABS Logo">
+                                </div>
+                                <div class="logo-text">
+                                    <span class="logo-main"><span class="logo-ai">AI.</span><span class="logo-labs">LABS</span></span>
+                                    <span class="logo-sub">Powered by RoboAI Hub</span>
+                                </div>
+                            </div>
+                        </a>
+                        <p class="footer-brand-desc">
+                            Building tomorrow's AI innovators through hands-on learning, real projects and continuous innovation.
+                        </p>
+                        <div class="footer-social-links">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-col footer-col-links">
+                        <h4 class="footer-col-title">Quick Links</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                            <li><a href="student-work.html">Student Work</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="index.html#our-labs">Our Labs</a></li>
+                            <li><a href="index.html#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Explore -->
+                    <div class="footer-col footer-col-explore">
+                        <h4 class="footer-col-title">Explore</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="index.html#our-labs">AI Learning Labs</a></li>
+                            <li><a href="student-work.html">Student Projects</a></li>
+                            <li><a href="projects.html">AI &amp; Computer Vision</a></li>
+                            <li><a href="projects.html">IoT &amp; Embedded Systems</a></li>
+                            <li><a href="about.html">Innovation Programs</a></li>
+                            <li><a href="book-demo.html">School Partnerships</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="footer-col footer-col-contact">
+                        <h4 class="footer-col-title">Contact</h4>
+                        <ul class="footer-contact-list">
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+917727002970">+91 7727002970</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:aidotlabs1@gmail.com">aidotlabs1@gmail.com</a>
+                            </li>
+                            <li>
+                                <a href="https://maps.google.com/?q=Indiabulls+Mega+Mall+Jodhpur" target="_blank" rel="noopener noreferrer" class="footer-address-link">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>T–I, 426 B, 4th Floor, Indiabulls Mega Mall, Jodhpur, Rajasthan</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright Bar -->
+                <div class="footer-bottom-bar">
+                    <p class="footer-copyright-text">
+                        &copy; 2026 AI.LABS. All rights reserved.
+                    </p>
+                    <div class="footer-bottom-badge">
+                        <span>Powered by RoboAI Hub</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js?v=4.6"></script>
+</body>
+</html>

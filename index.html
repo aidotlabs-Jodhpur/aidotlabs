@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI.LABS - Powered by RoboAI Hub</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=6.0">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="navbar-container">
+            <a href="index.html" class="logo-link">
+                <div class="logo-container">
+                    <div class="logo-image">
+                        <img src="images/logo.png" alt="AI.LABS Logo">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main"><span class="logo-ai">AI.</span><span class="logo-labs">LABS</span></span>
+                        <span class="logo-sub">Powered by RoboAI Hub</span>
+                    </div>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="student-work.html">Student Work</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#our-labs">Our Labs</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-overlay-glow"></div>
+            <div class="hero-container">
+                <!-- Left Side: Visual Area (matching AI Lab Robot Reference) -->
+                <div class="hero-left-spacer"></div>
+
+                <!-- Right Side: Hero Content -->
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="hero-line-dark">Building Tomorrow’s</span>
+                        <span class="hero-line-blue">AI Innovators.</span>
+                    </h1>
+                    <p class="hero-desc">AI labs built for schools — with curriculum, mentors, real projects and continuous innovation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Built. Tested. Taught." Project Section -->
+        <section class="projects-carousel-section" id="built-tested-taught">
+            <!-- Background Decorative Technology Waves & Grid -->
+            <div class="projects-bg-wave-left"></div>
+            <div class="projects-bg-wave-right"></div>
+            <div class="projects-dot-grid-left"></div>
+            <div class="projects-dot-grid-right"></div>
+
+            <div class="projects-carousel-container">
+                <!-- Section Header -->
+                <div class="projects-header">
+                    <div class="projects-sublabel">
+                        <span class="sublabel-dash"></span>
+                        <span>OUR WORK, REAL IMPACT.</span>
+                        <span class="sublabel-dash"></span>
+                    </div>
+                    <h2 class="projects-title">
+                        Built. <span class="highlight-blue">Tested.</span> Taught.
+                    </h2>
+                    
+                    <!-- Tagline Pill -->
+                    <div class="projects-tagline-pill">
+                        <div class="tagline-icon-box">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <span class="tagline-divider"></span>
+                        <span class="tagline-text">Real students. Real projects. <strong class="tagline-blue">Real technology.</strong></span>
+                    </div>
+                </div>
+
+                <!-- Carousel Wrapper -->
+                <div class="projects-carousel-wrapper">
+                    <!-- Navigation Arrow: Previous -->
+                    <button class="carousel-arrow-btn prev-btn" id="projCarouselPrev" aria-label="Previous Projects">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <!-- Carousel Viewport / Track -->
+                    <div class="projects-viewport" id="projCarouselViewport">
+                        <div class="projects-track" id="projCarouselTrack">
+                            <!-- Card 1: AI Vision & Object Detection -->
+                            <div class="project-slide-card" data-index="0">
+                                <div class="project-slide-img-box">
+                                    <img src="images/ai-vision-bot.jpg" alt="AI Vision & Object Detection" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Vision & Object Detection</h3>
+                                            <p class="project-subtitle">Real-Time Computer Vision</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">OpenCV</span>
+                                        <span class="project-tag">YOLO</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2: Sign Language Interpreter -->
+                            <div class="project-slide-card" data-index="1">
+                                <div class="project-slide-img-box">
+                                    <img src="images/sign-language.jpg" alt="Sign Language Interpreter" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-hands-asl-interpreting"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">Sign Language Interpreter</h3>
+                                            <p class="project-subtitle">AI-Based Hand Gesture Recognition</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">MediaPipe</span>
+                                        <span class="project-tag">Machine Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3: AI Voice Assistant -->
+                            <div class="project-slide-card" data-index="2">
+                                <div class="project-slide-img-box">
+                                    <img src="images/gallery-coding.jpg" alt="AI Voice Assistant" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-microphone-lines"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Voice Assistant</h3>
+                                            <p class="project-subtitle">Speech Recognition & Natural Language Processing</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">Speech Recognition</span>
+                                        <span class="project-tag">NLP</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 4: AI-Powered Smart Classroom -->
+                            <div class="project-slide-card" data-index="3">
+                                <div class="project-slide-img-box">
+                                    <img src="images/gallery-ai-lab.jpg" alt="AI-Powered Smart Classroom" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-chalkboard-user"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI-Powered Smart Classroom</h3>
+                                            <p class="project-subtitle">Intelligent Learning Technology</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">AI</span>
+                                        <span class="project-tag">Computer Vision</span>
+                                        <span class="project-tag">IoT</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 5: Face Detection & Recognition -->
+                            <div class="project-slide-card" data-index="4">
+                                <div class="project-slide-img-box">
+                                    <img src="images/smart-attendance.jpg" alt="Face Detection & Recognition" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-user-check"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">Face Detection & Recognition</h3>
+                                            <p class="project-subtitle">Real-Time Face Detection</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">OpenCV</span>
+                                        <span class="project-tag">Machine Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 6: AI Chatbot / AI Tutor -->
+                            <div class="project-slide-card" data-index="5">
+                                <div class="project-slide-img-box">
+                                    <img src="images/ai-tutor.jpg" alt="AI Chatbot / AI Tutor" loading="lazy">
+                                </div>
+                                <div class="project-slide-body">
+                                    <div class="project-title-row">
+                                        <div class="project-icon-box">
+                                            <i class="fa-solid fa-robot"></i>
+                                        </div>
+                                        <div class="project-title-meta">
+                                            <h3 class="project-name">AI Chatbot / AI Tutor</h3>
+                                            <p class="project-subtitle">Interactive AI Learning Assistant</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-tags-row">
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">NLP</span>
+                                        <span class="project-tag">LLM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Arrow: Next -->
+                    <button class="carousel-arrow-btn next-btn" id="projCarouselNext" aria-label="Next Projects">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Pagination Dots -->
+                <div class="projects-pagination" id="projCarouselPagination">
+                    <button class="pagination-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="pagination-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="pagination-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    <button class="pagination-dot" data-slide="3" aria-label="Go to slide 4"></button>
+                    <button class="pagination-dot" data-slide="4" aria-label="Go to slide 5"></button>
+                    <button class="pagination-dot" data-slide="5" aria-label="Go to slide 6"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: AI LEARNING TRANSFORMATION ("AI is changing what students need to learn.") -->
+        <section class="transformation-section" id="learning-transformation">
+            <!-- Background Decorative Technology Waves & Grid -->
+            <div class="transformation-bg-wave-left"></div>
+            <div class="transformation-bg-wave-right"></div>
+            <div class="transformation-dot-grid-left"></div>
+            <div class="transformation-dot-grid-right"></div>
+            <div class="transformation-dot-grid-bottom-left"></div>
+
+            <div class="transformation-container">
+                <!-- Section Heading with burst rays -->
+                <div class="transformation-header">
+                    <svg class="burst-rays" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="3" y1="12" x2="8" y2="12" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="5" y1="5" x2="9" y2="9" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="5" y1="19" x2="9" y2="15" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <h2 class="transformation-title">
+                        <span class="highlight-blue">AI</span> is changing what students need to learn.
+                    </h2>
+                    <svg class="burst-rays" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="21" y1="12" x2="16" y2="12" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="19" y1="5" x2="15" y2="9" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="19" y1="19" x2="15" y2="15" stroke="#0055ff" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <!-- Middle Image Collage (4 Real AI Project Photographs) -->
+                <div class="transformation-collage-wrapper">
+                    <!-- Image 1: 3D-Printed Hexapod/Spider Robot -->
+                    <div class="collage-item">
+                        <img src="images/spider-robot.jpg" alt="Robotics & Hardware Engineering - Multilegged Robot" loading="lazy">
+                    </div>
+
+                    <!-- Image 2: AI Lab Mentorship & Practical Training (Center Prominent) -->
+                    <div class="collage-item center-featured">
+                        <img src="images/mentor-workshop.jpg" alt="Educator Mentorship & Hands-on AI Lab Training" loading="lazy">
+                    </div>
+
+                    <!-- Image 3: Autonomous Robot Dog Soccer -->
+                    <div class="collage-item">
+                        <img src="images/robot-soccer.jpg" alt="Autonomous Quadruped Robot Soccer Arena" loading="lazy">
+                    </div>
+
+                    <!-- Image 4: Animatronic AI Head & Embedded Programming -->
+                    <div class="collage-item">
+                        <img src="images/animatronic-head.jpg" alt="Animatronic AI Robotics & Embedded Programming" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Bottom Comparison: From Learning ABOUT -> To Learning THROUGH -->
+                <div class="transformation-comparison-wrap">
+                    <!-- Left: From Box -->
+                    <div class="comparison-box-col">
+                        <svg class="comparison-burst-left" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="3" y1="12" x2="8" y2="12" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="5" y1="6" x2="9" y2="9" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="5" y1="18" x2="9" y2="15" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                        </svg>
+                        <span class="comparison-label-top">From</span>
+                        <div class="comparison-pill pill-from">
+                            <span>Learning <strong class="pill-keyword">ABOUT</strong> technology</span>
+                        </div>
+                    </div>
+
+                    <!-- Center Arrow -->
+                    <div class="comparison-arrow-divider">
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </div>
+
+                    <!-- Right: To Box -->
+                    <div class="comparison-box-col">
+                        <span class="comparison-label-top">To</span>
+                        <div class="comparison-pill pill-to">
+                            <span>Learning <strong class="pill-keyword">THROUGH</strong> technology</span>
+                        </div>
+                        <svg class="comparison-burst-right" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="21" y1="12" x2="16" y2="12" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="19" y1="6" x2="15" y2="9" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="19" y1="18" x2="15" y2="15" stroke="#0055ff" stroke-width="2.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: AI.LABS ECOSYSTEM ("NOT JUST AN AI LAB / AN ECOSYSTEM" Scroll Effect) -->
+        <section class="home-ecosystem-section" id="ecosystem">
+            <!-- Background Decorative Technology Waves & Grid -->
+            <div class="home-eco-wave-left"></div>
+            <div class="home-eco-wave-right"></div>
+            <div class="home-eco-dots-left"></div>
+            <div class="home-eco-dots-right"></div>
+
+            <!-- Sticky Viewport Stage -->
+            <div class="eco-sticky-viewport" id="ecoStickyViewport">
+                <div class="home-eco-container">
+                    
+                    <!-- STAGE 1: Initial Minimal Headline ("NOT JUST AN AI LAB.") -->
+                    <div class="eco-stage-screen eco-stage-initial" id="ecoStageInitial">
+                        <div class="eco-initial-content">
+                            <div class="eco-eyebrow-tag">
+                                <i class="fa-solid fa-layer-group"></i>
+                                <span>AI EDUCATION PARADIGM</span>
+                            </div>
+                            <h2 class="eco-giant-headline">
+                                NOT JUST AN <span class="eco-highlight-ai">AI LAB.</span>
+                            </h2>
+                            <div class="eco-scroll-indicator">
+                                <span>SCROLL TO EXPLORE</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STAGE 2: Revealed Headline & Complete Ecosystem Content ("AN ECOSYSTEM.") -->
+                    <div class="eco-stage-screen eco-stage-revealed" id="ecoStageRevealed">
+                        <!-- Main Hero Heading -->
+                        <div class="eco-hero-header">
+                            <h2 class="eco-hero-title">
+                                <span class="eco-title-line-1">AN <span class="eco-highlight-ecosystem">ECOSYSTEM.</span></span>
+                            </h2>
+                            <p class="eco-hero-desc">
+                                A comprehensive, living deep-tech environment engineered to empower schools from foundational learning to cutting-edge student innovation.
+                            </p>
+                        </div>
+
+                        <!-- 4 Real Photographs Showcase (AI Hardware, AI Curriculum, AI Mentors, AI Projects) -->
+                        <div class="eco-photos-showcase">
+                            <!-- Photo 1: AI Hardware -->
+                            <div class="eco-photo-card">
+                                <div class="eco-photo-img-wrap">
+                                    <img src="images/eco-hardware.jpg" alt="AI Hardware - Students Assembling Circuit Boards & Robotics Hardware" loading="lazy">
+                                </div>
+                                <div class="eco-photo-badge">
+                                    <i class="fa-solid fa-microchip"></i>
+                                    <span>Hardware</span>
+                                </div>
+                            </div>
+
+                            <!-- Photo 2: AI Curriculum -->
+                            <div class="eco-photo-card">
+                                <div class="eco-photo-img-wrap">
+                                    <img src="images/eco-curriculum.jpg" alt="AI Curriculum - Structured AI & Robotics Lab Classrooms" loading="lazy">
+                                </div>
+                                <div class="eco-photo-badge">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    <span>Curriculum</span>
+                                </div>
+                            </div>
+
+                            <!-- Photo 3: AI Mentors -->
+                            <div class="eco-photo-card">
+                                <div class="eco-photo-img-wrap">
+                                    <img src="images/eco-mentors.jpg" alt="AI Mentors - Dedicated Mentors Guiding Students on Real Tech" loading="lazy">
+                                </div>
+                                <div class="eco-photo-badge">
+                                    <i class="fa-solid fa-user-graduate"></i>
+                                    <span>Mentors</span>
+                                </div>
+                            </div>
+
+                            <!-- Photo 4: AI Projects -->
+                            <div class="eco-photo-card">
+                                <div class="eco-photo-img-wrap">
+                                    <img src="images/eco-projects.jpg" alt="AI Projects - Real-World AI & Robotics Demonstrations to Dignitaries" loading="lazy">
+                                </div>
+                                <div class="eco-photo-badge">
+                                    <i class="fa-solid fa-laptop-code"></i>
+                                    <span>Projects</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 Connected Ecosystem Pillars Bar -->
+                        <div class="eco-pillars-bar">
+                            <div class="eco-pillar-item"><i class="fa-solid fa-microchip"></i><span>Hardware</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-book-open"></i><span>Curriculum</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-user-graduate"></i><span>Mentors</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-laptop-code"></i><span>Projects</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-award"></i><span>Certifications</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-atom"></i><span>Continuous R&D</span></div>
+                            <div class="eco-pillar-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            <div class="eco-pillar-item"><i class="fa-solid fa-arrows-rotate"></i><span>Annual Upgrades</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: WHAT HAPPENS WHEN STUDENTS GET TO BUILD? -->
+        <section class="students-build-section" id="student-builds">
+            <!-- Background Decorative Technology Waves & Grid -->
+            <div class="build-bg-glow-left"></div>
+            <div class="build-bg-glow-right"></div>
+            <div class="build-bg-dots-left"></div>
+            <div class="build-bg-dots-right"></div>
+
+            <!-- Left & Right Background Circuit SVG Traces -->
+            <svg class="build-circuit-svg build-circuit-left" viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M 0 45 L 80 45 L 120 85 L 175 85" stroke="rgba(0, 140, 255, 0.12)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="175" cy="85" r="3.5" fill="rgba(0, 195, 255, 0.35)"/>
+                <path d="M 0 95 L 50 95 L 75 120 L 130 120" stroke="rgba(0, 85, 255, 0.08)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="130" cy="120" r="2.5" fill="rgba(0, 85, 255, 0.25)"/>
+            </svg>
+            <svg class="build-circuit-svg build-circuit-right" viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M 240 45 L 160 45 L 120 85 L 65 85" stroke="rgba(0, 140, 255, 0.12)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="65" cy="85" r="3.5" fill="rgba(0, 195, 255, 0.35)"/>
+                <path d="M 240 95 L 190 95 L 165 120 L 110 120" stroke="rgba(0, 85, 255, 0.08)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="110" cy="120" r="2.5" fill="rgba(0, 85, 255, 0.25)"/>
+            </svg>
+
+            <div class="students-build-container">
+                <!-- Main Header Block -->
+                <div class="students-build-header">
+                    <!-- Eyebrow Pill with Circuit Accents -->
+                    <div class="build-eyebrow-wrap">
+                        <svg class="build-eyebrow-line-left" width="44" height="14" viewBox="0 0 44 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M 0 7 L 32 7 L 44 3" stroke="#0070f3" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M 12 12 L 36 12" stroke="#00c3ff" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                        </svg>
+                        <div class="build-eyebrow-pill">
+                            <span>WHAT HAPPENS WHEN STUDENTS GET TO</span>
+                        </div>
+                        <svg class="build-eyebrow-line-right" width="44" height="14" viewBox="0 0 44 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M 44 7 L 12 7 L 0 3" stroke="#0070f3" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M 32 12 L 8 12" stroke="#00c3ff" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                        </svg>
+                    </div>
+
+                    <!-- Main Title: Build? -->
+                    <h2 class="students-build-title">
+                        <span class="build-title-text">Build?</span>
+                    </h2>
+
+                    <!-- Supporting Text -->
+                    <p class="students-build-desc">
+                        Hands-on learning. Real projects. Future-ready <strong class="build-desc-highlight">skills.</strong>
+                    </p>
+
+                    <!-- Accent Underline with Glowing Cyan Dot -->
+                    <div class="build-title-line-accent">
+                        <span class="build-line-bar"></span>
+                        <span class="build-line-dot"></span>
+                    </div>
+                </div>
+
+                <!-- 8 Real Project Cards Horizontal Scrolling Carousel -->
+                <div class="build-carousel-wrapper">
+                    <!-- Navigation Arrow: Previous -->
+                    <button class="carousel-arrow-btn prev-btn build-arrow-prev" id="buildCarouselPrev" aria-label="Previous Projects">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <!-- Carousel Viewport -->
+                    <div class="build-carousel-viewport" id="buildCarouselViewport">
+                        <!-- Carousel Track (Single Horizontal Row) -->
+                        <div class="build-carousel-track" id="buildCarouselTrack">
+                            <!-- Card 1: MAGIC MIRROR -->
+                            <article class="build-card" data-index="0">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/project-magic-mirror.jpg" alt="Magic Mirror - Smart interactive AI and IoT display" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">AI + IoT</span>
+                                    <h3 class="build-card-title">MAGIC MIRROR</h3>
+                                    <p class="build-card-desc">A smart mirror that greets, informs and interacts with you.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-microchip"></i>
+                                            <span>Raspberry Pi</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-camera"></i>
+                                            <span>Camera</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-desktop"></i>
+                                            <span>Display</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 2: SIGN LANGUAGE TRANSLATOR -->
+                            <article class="build-card" data-index="1">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/project-sign-translator.jpg" alt="Sign Language Translator - AI and computer vision communication tool" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">AI + COMPUTER VISION</span>
+                                    <h3 class="build-card-title">SIGN LANGUAGE TRANSLATOR</h3>
+                                    <p class="build-card-desc">Bridging communication gaps with AI and computer vision.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-regular fa-circle-dot"></i>
+                                            <span>Webcam</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-brands fa-python"></i>
+                                            <span>Python</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <svg class="tech-chip-svg" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <circle cx="12" cy="6" r="3"/>
+                                                <circle cx="6" cy="17" r="3"/>
+                                                <circle cx="18" cy="17" r="3"/>
+                                            </svg>
+                                            <span>OpenCV</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 3: AUTONOMOUS DRONE -->
+                            <article class="build-card" data-index="2">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/project-drone.jpg" alt="Autonomous Drone - Intelligent autonomous navigation system" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">ROBOTICS + AI</span>
+                                    <h3 class="build-card-title">AUTONOMOUS DRONE</h3>
+                                    <p class="build-card-desc">Detects, navigates and makes decisions on its own.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-microchip"></i>
+                                            <span>ESP32</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-location-dot"></i>
+                                            <span>GPS</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-camera"></i>
+                                            <span>Camera</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 4: WASTE SORTER -->
+                            <article class="build-card" data-index="3">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/project-waste-sorter.jpg" alt="Waste Sorter - Automated AI robotic waste separation system" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">AI + ROBOTICS</span>
+                                    <h3 class="build-card-title">WASTE SORTER</h3>
+                                    <p class="build-card-desc">Automatically identifies and sorts waste using AI.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <svg class="tech-chip-svg" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                                                <path d="M16.5 6A5.5 5.5 0 0 0 12 8.5 5.5 5.5 0 0 0 7.5 6 5.5 5.5 0 0 0 2 11.5 5.5 5.5 0 0 0 7.5 17 5.5 5.5 0 0 0 12 14.5 5.5 5.5 0 0 0 16.5 17 5.5 5.5 0 0 0 22 11.5 5.5 5.5 0 0 0 16.5 6zm-9 9A3.5 3.5 0 0 1 4 11.5 3.5 3.5 0 0 1 7.5 8a3.5 3.5 0 0 1 3.5 3.5A3.5 3.5 0 0 1 7.5 15zm9 0a3.5 3.5 0 0 1-3.5-3.5A3.5 3.5 0 0 1 16.5 8a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5z"/>
+                                            </svg>
+                                            <span>Arduino</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-gauge-high"></i>
+                                            <span>Servo Motor</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <svg class="tech-chip-svg" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <circle cx="12" cy="12" r="2.5" fill="currentColor"/>
+                                                <path d="M7 7a7 7 0 0 0 0 10"/>
+                                                <path d="M17 7a7 7 0 0 1 0 10"/>
+                                            </svg>
+                                            <span>Sensors</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 5: AI VISION BOT -->
+                            <article class="build-card" data-index="4">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/ai-vision-bot.jpg" alt="AI Vision Bot - Autonomous edge computing rover" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">AI + EMBEDDED AI</span>
+                                    <h3 class="build-card-title">AI VISION BOT</h3>
+                                    <p class="build-card-desc">Self-driving robotic vehicle with on-device computer vision for lane and obstacle tracking.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-robot"></i>
+                                            <span>Edge AI</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-brands fa-python"></i>
+                                            <span>Python</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-camera"></i>
+                                            <span>Sensors</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 6: PEOPLE COUNTING SYSTEM -->
+                            <article class="build-card" data-index="5">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/people-counter.jpg" alt="People Counting System - Computer vision occupancy tracking" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">COMPUTER VISION</span>
+                                    <h3 class="build-card-title">PEOPLE COUNTING SYSTEM</h3>
+                                    <p class="build-card-desc">Smart camera analytics tracking foot traffic, occupancy, and crowd dynamics in real time.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-users"></i>
+                                            <span>YOLO</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-shapes"></i>
+                                            <span>OpenCV</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-brands fa-python"></i>
+                                            <span>Python</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 7: SMART TRAFFIC SYSTEM -->
+                            <article class="build-card" data-index="6">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/smart-traffic.jpg" alt="Smart Traffic System - Adaptive AI traffic management" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">AI + SMART CITY</span>
+                                    <h3 class="build-card-title">SMART TRAFFIC SYSTEM</h3>
+                                    <p class="build-card-desc">Adaptive junction controller that dynamically adjusts traffic signals based on vehicle density.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-traffic-light"></i>
+                                            <span>Smart Sensors</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-microchip"></i>
+                                            <span>Microcontroller</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-chart-line"></i>
+                                            <span>Analytics</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Card 8: AI TUTOR ASSISTANT -->
+                            <article class="build-card" data-index="7">
+                                <div class="build-card-img-wrap">
+                                    <img src="images/ai-tutor.jpg" alt="AI Tutor Assistant - NLP and interactive learning companion" loading="lazy">
+                                </div>
+                                <div class="build-card-body">
+                                    <span class="build-category-badge">NLP + AI TUTOR</span>
+                                    <h3 class="build-card-title">AI TUTOR ASSISTANT</h3>
+                                    <p class="build-card-desc">Natural language AI companion providing 24/7 concept explanations and interactive quizzes.</p>
+                                    <div class="build-tech-bar">
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-brain"></i>
+                                            <span>LLM</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-brands fa-python"></i>
+                                            <span>Python</span>
+                                        </div>
+                                        <div class="tech-chip">
+                                            <i class="fa-solid fa-comments"></i>
+                                            <span>NLP</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Arrow: Next -->
+                    <button class="carousel-arrow-btn next-btn build-arrow-next" id="buildCarouselNext" aria-label="Next Projects">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Pagination Dots -->
+                <div class="projects-pagination build-pagination" id="buildCarouselPagination">
+                    <button class="pagination-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="pagination-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="pagination-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    <button class="pagination-dot" data-slide="3" aria-label="Go to slide 4"></button>
+                    <button class="pagination-dot" data-slide="4" aria-label="Go to slide 5"></button>
+                    <button class="pagination-dot" data-slide="5" aria-label="Go to slide 6"></button>
+                    <button class="pagination-dot" data-slide="6" aria-label="Go to slide 7"></button>
+                    <button class="pagination-dot" data-slide="7" aria-label="Go to slide 8"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Lab Packages Section (Section 4) -->
+        <section class="packages-section" id="our-labs">
+            <!-- Left & Right Circuit Backgrounds (SVG) -->
+            <svg class="packages-circuit-left" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 0 60 L 70 60 L 100 90 L 100 140" stroke="rgba(0, 195, 255, 0.08)" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="100" cy="140" r="3" fill="rgba(0, 195, 255, 0.2)"/>
+                <path d="M 0 110 L 40 110 L 60 130 L 120 130" stroke="rgba(0, 85, 255, 0.06)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            
+            <svg class="packages-circuit-right" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 200 60 L 130 60 L 100 90 L 100 140" stroke="rgba(0, 195, 255, 0.08)" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="100" cy="140" r="3" fill="rgba(0, 195, 255, 0.2)"/>
+                <path d="M 200 110 L 160 110 L 140 130 L 80 130" stroke="rgba(0, 85, 255, 0.06)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+
+            <div class="packages-container">
+                <!-- Section Badge & Heading -->
+                <div class="packages-header">
+                    <div class="packages-badge-container">
+                        <span class="badge-line-left"></span>
+                        <div class="packages-badge">
+                            <span>AI LAB PACKAGES</span>
+                        </div>
+                        <span class="badge-line-right"></span>
+                    </div>
+                    <h2 class="packages-title">
+                        Choose the <span class="gradient-text">Right AI Lab</span>
+                    </h2>
+                    <div class="packages-title-line">
+                        <span class="line-dot"></span>
+                    </div>
+                    <p class="packages-desc">
+                        Scalable lab implementations tailored for small to large scale school operations.
+                    </p>
+                </div>
+
+                <!-- Professional Comparison Table -->
+                <div class="packages-table-responsive-wrapper">
+                    <!-- Mobile Scroll Indicator -->
+                    <div class="table-mobile-hint">
+                        <i class="fa-solid fa-arrows-left-right"></i>
+                        <span>Scroll horizontally to compare all plans</span>
+                    </div>
+
+                    <div class="packages-table-card">
+                        <table class="packages-comparison-table" aria-label="AI.LABS Packages Comparison Table">
+                            <thead>
+                                <tr>
+                                    <th class="col-feature-head" scope="col">
+                                        <div class="feature-head-content">
+                                            <span class="head-sub">AI LAB TIERS</span>
+                                            <h3 class="head-title">Features & Capabilities</h3>
+                                            <p class="head-desc">Compare turnkey packages tailored for school labs</p>
+                                        </div>
+                                    </th>
+                                    <th class="col-plan-head" scope="col">
+                                        <div class="plan-head-wrap">
+                                            <div class="plan-head-icon">
+                                                <i class="fa-solid fa-graduation-cap"></i>
+                                            </div>
+                                            <h3 class="plan-head-title">Basic AI Lab</h3>
+                                            <div class="table-price">₹2,00,000</div>
+                                            <span class="plan-head-capacity">8–10 Students / Session</span>
+                                        </div>
+                                    </th>
+                                    <th class="col-plan-head" scope="col">
+                                        <div class="plan-head-wrap">
+                                            <div class="plan-head-icon">
+                                                <i class="fa-solid fa-robot"></i>
+                                            </div>
+                                            <h3 class="plan-head-title">Advanced AI Lab</h3>
+                                            <div class="table-price">₹4,00,000</div>
+                                            <span class="plan-head-capacity">15–18 Students / Session</span>
+                                        </div>
+                                    </th>
+                                    <th class="col-plan-head" scope="col">
+                                        <div class="plan-head-wrap">
+                                            <div class="plan-head-icon">
+                                                <i class="fa-solid fa-gem"></i>
+                                            </div>
+                                            <h3 class="plan-head-title">Premium AI Lab</h3>
+                                            <div class="table-price">₹9,00,000</div>
+                                            <span class="plan-head-capacity">25–30 Students / Session</span>
+                                        </div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-users feature-row-icon"></i> Students per Session</th>
+                                    <td class="plan-cell"><strong>8–10</strong> Students</td>
+                                    <td class="plan-cell"><strong>15–18</strong> Students</td>
+                                    <td class="plan-cell"><strong>25–30</strong> Students</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-book-open feature-row-icon"></i> Full Curriculum</th>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>1 Year Structured</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>1 Year Structured</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>1 Year Structured</span></div></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-user-graduate feature-row-icon"></i> Certified Mentor Training Support</th>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Included</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Included</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Included</span></div></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-code feature-row-icon"></i> Software & Development Tools</th>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>All Free & Open</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>All Free & Open</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>All Free & Open</span></div></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-layer-group feature-row-icon"></i> Annual New Projects</th>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Updates</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Updates</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Updates</span></div></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="feature-cell"><i class="fa-solid fa-arrows-rotate feature-row-icon"></i> Annual Lab Review</th>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Audit</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Audit</span></div></td>
+                                    <td class="plan-cell"><div class="feature-check-wrap"><i class="fa-solid fa-circle-check"></i><span>Yearly Audit</span></div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dotted grid technology pattern at bottom -->
+            <div class="packages-bottom-pattern"></div>
+        </section>
+
+        <!-- SECTION: ABOUT AI.LABS (Why AI.LABS Exists) -->
+        <section class="about-page-main" id="about-us">
+            <!-- Background Decorative Technology Ambient Elements -->
+            <div class="about-bg-glow-top"></div>
+            <div class="about-bg-glow-bottom"></div>
+            <div class="about-dots-pattern-left"></div>
+            <div class="about-dots-pattern-right"></div>
+
+            <div class="about-content-container">
+                <!-- PART 1: ABOUT AI.LABS (Centered Top Section) -->
+                <div class="about-hero-section" id="about-intro">
+                    <!-- Top Badge -->
+                    <div class="about-badge-wrapper">
+                        <span class="about-badge-line-left"></span>
+                        <div class="about-pill-badge">
+                            <span>ABOUT AI.LABS</span>
+                        </div>
+                        <span class="about-badge-line-right"></span>
+                    </div>
+
+                    <!-- Main Heading (2 Lines, Centered) -->
+                    <h2 class="about-main-heading">
+                        Why AI.LABS<br>
+                        <span class="about-highlight-blue">exists.</span>
+                    </h2>
+
+                    <!-- Supporting Paragraph -->
+                    <p class="about-main-desc">
+                        Technology is changing faster than classrooms can adapt. AI.LABS exists to bridge that gap by bringing practical AI learning into schools—where students can move beyond consuming technology and start creating it.
+                    </p>
+                </div>
+
+                <!-- PART 2: OUR MISSION -->
+                <div class="about-mission-section" id="our-mission">
+                    <div class="about-section-header">
+                        <h3 class="about-section-heading">Our Mission</h3>
+                        <div class="about-section-bar"></div>
+                    </div>
+
+                    <!-- 6 Mission Cards (3 Columns Desktop Grid) -->
+                    <div class="about-mission-grid">
+                        <!-- Card 1: Educate -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Educate</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Hands-on learning from school to industry.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Certify -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Certify</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Industry-ready mentors and professionals.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Build -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Build</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Advanced labs with full infrastructure.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Automate -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-gear"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Automate</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Intelligent solutions for real businesses.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 5: Innovate -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Innovate</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Research-grade projects and patents.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 6: Empower -->
+                        <div class="about-mission-card">
+                            <div class="mission-card-icon-box">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                            <div class="mission-card-content">
+                                <h4 class="mission-card-title">Empower</h4>
+                                <div class="mission-card-dash"></div>
+                                <p class="mission-card-text">Create creators, not just tech consumers.</p>
+                            </div>
+                            <div class="mission-card-corner-arrow" aria-hidden="true">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="7" x2="17" y2="17"></line>
+                                    <polyline points="17 7 17 17 7 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PART 3: OUR VISION -->
+                <div class="about-vision-section" id="our-vision">
+                    <div class="about-vision-card">
+                        <!-- Left: Concentric Radar Graphic with Glowing Eye -->
+                        <div class="about-vision-left">
+                            <div class="about-vision-radar">
+                                <div class="radar-outer-ring"></div>
+                                <div class="radar-inner-ring"></div>
+                                <div class="radar-center-icon">
+                                    <i class="fa-solid fa-eye"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Middle: Vision Title & Description -->
+                        <div class="about-vision-middle">
+                            <h3 class="about-vision-title">Our <span class="about-highlight-blue">Vision</span></h3>
+                            <div class="about-vision-dash"></div>
+                            <p class="about-vision-text">
+                                To transform every school into a future-ready innovation hub where students learn by building, experimenting, and creating with Artificial Intelligence.
+                            </p>
+                        </div>
+
+                        <!-- Right: Digital City Illustration -->
+                        <div class="about-vision-right-visual">
+                            <img src="images/vision_visual.png" alt="Future City AI Innovation Graphic" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PART 4: FOUNDER -->
+                <div class="about-founder-section" id="founder">
+                    <div class="about-founder-grid">
+                        <!-- Left Column: Founder Photo Card -->
+                        <div class="founder-image-column">
+                            <div class="founder-image-backdrop"></div>
+                            <div class="founder-image-card">
+                                <img src="images/founder.jpg?v=2.0" alt="Mukund Maheshwari - Founder, AI.LABS" loading="lazy">
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Founder Details, Quote & Signature -->
+                        <div class="founder-content-column">
+                            <h3 class="founder-name">Mukund Maheshwari</h3>
+                            <h4 class="founder-role">Founder and CEO, AI.LABS</h4>
+
+                            <!-- Quote Box -->
+                            <div class="founder-quote-box">
+                                <div class="quote-icon-mark" aria-hidden="true">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                </div>
+                                <p class="founder-quote-text">
+                                    When I saw how quickly technology was changing, I realized our education system wasn’t keeping up. AI.LABS was born from a simple belief — that every student deserves the chance to build, create and shape the future with AI.
+                                </p>
+                                <div class="quote-icon-mark quote-icon-mark-right" aria-hidden="true">
+                                    <i class="fa-solid fa-quote-right"></i>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: POWERED BY ROBOAI HUB & TRUSTED INSTITUTIONS -->
+        <section class="roboai-hub-section" id="powered-by-roboai">
+            <!-- Ambient Background Glows & Dot Grids -->
+            <div class="roboai-bg-glow-top"></div>
+            <div class="roboai-bg-glow-bottom"></div>
+            <div class="roboai-dots-left"></div>
+            <div class="roboai-dots-right"></div>
+
+            <div class="roboai-hub-container">
+                <!-- PART 1: ROBOAI HUB BRANDING & INTRODUCTION -->
+                <div class="roboai-hub-intro-card">
+                    <!-- Top Badge -->
+                    <div class="roboai-badge-wrap">
+                        <span class="roboai-badge-line-left"></span>
+                        <div class="roboai-pill-badge">
+                            <span>POWERED BY</span>
+                        </div>
+                        <span class="roboai-badge-line-right"></span>
+                    </div>
+
+                    <!-- Prominent RoboAI Hub Logo Box -->
+                    <div class="roboai-brand-logo-wrap">
+                        <div class="roboai-logo-card">
+                            <img src="images/roboai-hub-logo.png?v=2" alt="RoboAI Hub Logo" class="roboai-main-logo" loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <p class="roboai-hub-desc">
+                        <strong class="roboai-text-highlight">RoboAI Hub</strong> is a Robotics &amp; Artificial Intelligence ecosystem integrating education, innovation, and automation to build practical deep-tech solutions and future-ready opportunities.
+                    </p>
+
+                    <!-- 5 Feature Badges -->
+                    <div class="roboai-features-row">
+                        <div class="roboai-feature-pill">
+                            <i class="fa-solid fa-robot"></i>
+                            <span>Robotics</span>
+                        </div>
+                        <span class="roboai-pill-sep"></span>
+                        <div class="roboai-feature-pill">
+                            <i class="fa-solid fa-brain"></i>
+                            <span>Artificial Intelligence</span>
+                        </div>
+                        <span class="roboai-pill-sep"></span>
+                        <div class="roboai-feature-pill">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span>Innovation</span>
+                        </div>
+                        <span class="roboai-pill-sep"></span>
+                        <div class="roboai-feature-pill">
+                            <i class="fa-solid fa-gear"></i>
+                            <span>Automation</span>
+                        </div>
+                        <span class="roboai-pill-sep"></span>
+                        <div class="roboai-feature-pill">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Future Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PART 2: TRUSTED INSTITUTIONS / SCHOOL LOGOS -->
+                <div class="roboai-institutions-card">
+                    <div class="institutions-header">
+                        <div class="institutions-badge-wrap">
+                            <span class="roboai-badge-line-left"></span>
+                            <div class="institutions-pill-badge">
+                                <span>TRUSTED BY</span>
+                            </div>
+                            <span class="roboai-badge-line-right"></span>
+                        </div>
+
+                        <h2 class="institutions-title">
+                            Leading Schools <span class="highlight-blue">&amp; Institutions</span>
+                        </h2>
+                        <p class="institutions-subdesc">
+                            We are proud to be associated with reputed schools and institutions that trust us for their AI &amp; robotics learning journey.
+                        </p>
+                    </div>
+
+                    <!-- Single Horizontal Scrolling Track (12 Logos in 1 Row) -->
+                    <div class="institutions-slider-wrapper">
+                        <!-- Navigation Arrows -->
+                        <button class="slider-nav-btn slider-prev-btn" id="instPrevBtn" aria-label="Previous Schools">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+
+                        <div class="institutions-slider-track-wrap trusted-logos-viewport" id="instTrackWrap">
+                            <div class="institutions-slider-track trusted-logos-track" id="instTrack">
+                                <!-- 1. Bodhi international School -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-bodhi.png?v=3.2" alt="Bodhi international School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Bodhi international<br>School</span>
+                                </div>
+
+                                <!-- 2. SKIT -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-skit.png?v=3.2" alt="SKIT" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">SKIT</span>
+                                </div>
+
+                                <!-- 3. IGet Innovations -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-iget.png" alt="IGet Innovations" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">IGet Innovations</span>
+                                </div>
+
+                                <!-- 4. Adarsh vidya Mandir -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-adarsh.png" alt="Adarsh vidya Mandir" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Adarsh vidya<br>Mandir</span>
+                                </div>
+
+                                <!-- 5. Kendriya Vidyalaya Sangathan -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-kvs.png?v=3.2" alt="Kendriya Vidyalaya Sangathan" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Kendriya Vidyalaya<br>Sangathan</span>
+                                </div>
+
+                                <!-- 6. Parshva international School -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-parshwa.png?v=3.2" alt="Parshva international School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Parshva international<br>School</span>
+                                </div>
+
+                                <!-- 7. JIET University -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-jiet.png?v=3.2" alt="JIET University" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">JIET University</span>
+                                </div>
+
+                                <!-- 8. IIT JODHPUR -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-iitj.png?v=3.2" alt="IIT JODHPUR" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">IIT<br>JODHPUR</span>
+                                </div>
+
+                                <!-- 9. T.T.C.L.R.D.C. -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-ttclrdc.png?v=3.2" alt="T.T.C.L.R.D.C." loading="lazy">
+                                    </div>
+                                    <span class="institution-name">T.T.C.L.R.D.C.</span>
+                                </div>
+
+                                <!-- 10. MBM University -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-mbm.png?v=3.2" alt="MBM University" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">MBM University</span>
+                                </div>
+
+                                <!-- 11. Rotary Public School -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-rotary.png?v=3.2" alt="Rotary Public School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Rotary Public<br>School</span>
+                                </div>
+
+                                <!-- 12. INDEED FOUNDATION -->
+                                <div class="institution-logo-card trusted-logo-card">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-indeed.png?v=2.0" alt="INDEED FOUNDATION" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">INDEED<br>FOUNDATION</span>
+                                </div>
+
+                                <!-- Set 2: Duplicate for Seamless Continuous Infinite Scrolling -->
+                                <!-- 1. Bodhi international School -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-bodhi.png?v=3.2" alt="Bodhi international School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Bodhi international<br>School</span>
+                                </div>
+
+                                <!-- 2. SKIT -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-skit.png?v=3.2" alt="SKIT" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">SKIT</span>
+                                </div>
+
+                                <!-- 3. IGet Innovations -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-iget.png" alt="IGet Innovations" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">IGet Innovations</span>
+                                </div>
+
+                                <!-- 4. Adarsh vidya Mandir -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-adarsh.png" alt="Adarsh vidya Mandir" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Adarsh vidya<br>Mandir</span>
+                                </div>
+
+                                <!-- 5. Kendriya Vidyalaya Sangathan -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-kvs.png?v=3.2" alt="Kendriya Vidyalaya Sangathan" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Kendriya Vidyalaya<br>Sangathan</span>
+                                </div>
+
+                                <!-- 6. Parshva international School -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-parshwa.png?v=3.2" alt="Parshva international School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Parshva international<br>School</span>
+                                </div>
+
+                                <!-- 7. JIET University -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-jiet.png?v=3.2" alt="JIET University" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">JIET University</span>
+                                </div>
+
+                                <!-- 8. IIT JODHPUR -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-iitj.png?v=3.2" alt="IIT JODHPUR" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">IIT<br>JODHPUR</span>
+                                </div>
+
+                                <!-- 9. T.T.C.L.R.D.C. -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-ttclrdc.png?v=3.2" alt="T.T.C.L.R.D.C." loading="lazy">
+                                    </div>
+                                    <span class="institution-name">T.T.C.L.R.D.C.</span>
+                                </div>
+
+                                <!-- 10. MBM University -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-mbm.png?v=3.2" alt="MBM University" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">MBM University</span>
+                                </div>
+
+                                <!-- 11. Rotary Public School -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-rotary.png?v=3.2" alt="Rotary Public School" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">Rotary Public<br>School</span>
+                                </div>
+
+                                <!-- 12. INDEED FOUNDATION -->
+                                <div class="institution-logo-card trusted-logo-card" aria-hidden="true">
+                                    <div class="logo-wrapper institution-img-box">
+                                        <img src="images/logo-indeed.png?v=2.0" alt="INDEED FOUNDATION" loading="lazy">
+                                    </div>
+                                    <span class="institution-name">INDEED<br>FOUNDATION</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="slider-nav-btn slider-next-btn" id="instNextBtn" aria-label="Next Schools">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: EMOTIONAL STORYTELLING ("THE FUTURE ISN'T SOMETHING... THEY SHOULD BUILD IT.") -->
+        <section class="story-build-section" id="build-the-future">
+            <div class="story-sticky-viewport">
+                <!-- Ambient Circuit Background Traces -->
+                <svg class="story-circuit-svg story-circuit-top-left" viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M 0 35 L 75 35 L 110 70 L 170 70" stroke="rgba(0, 140, 255, 0.14)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="170" cy="70" r="3" fill="rgba(0, 195, 255, 0.4)"/>
+                    <path d="M 0 85 L 45 85 L 65 105 L 125 105" stroke="rgba(0, 85, 255, 0.09)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="125" cy="105" r="2.5" fill="rgba(0, 85, 255, 0.3)"/>
+                </svg>
+                <svg class="story-circuit-svg story-circuit-top-right" viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M 240 35 L 165 35 L 130 70 L 70 70" stroke="rgba(0, 140, 255, 0.14)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="70" cy="70" r="3" fill="rgba(0, 195, 255, 0.4)"/>
+                </svg>
+                <div class="story-dots-bottom-left"></div>
+
+                <div class="story-build-container">
+                    <div class="story-content-col">
+                        <!-- Stage 1: Initial Statement & Minimal Animated Downward Scroll Indicator -->
+                        <div class="story-stage-initial" id="storyStageInitial">
+                            <svg class="story-top-accent" width="36" height="12" viewBox="0 0 36 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M 0 4 L 28 4 L 36 1" stroke="#0066ff" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M 6 10 L 26 10" stroke="#00c3ff" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+                            </svg>
+                            <h2 class="story-statement-main">
+                                The future isn’t something<br>
+                                students should only<br>
+                                <span class="story-highlight-blue">learn about.</span>
+                            </h2>
+                            <div class="story-scroll-indicator" aria-label="Scroll down to continue">
+                                <div class="story-scroll-widget">
+                                    <span class="story-scroll-stem"></span>
+                                    <div class="story-scroll-circle">
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stage 2: Revealed Statement ("They should build it.") & Brand Block -->
+                        <div class="story-stage-revealed" id="storyStageRevealed">
+                            <h3 class="story-statement-reveal">
+                                They should <span class="story-build-wrap"><span class="story-build-text">build it.</span><svg class="story-underline-svg" viewBox="0 0 160 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 4 8 Q 80 14, 156 6" stroke="#0066ff" stroke-width="3.5" stroke-linecap="round"/></svg></span>
+                            </h3>
+
+                            <div class="story-brand-wrap">
+                                <div class="story-brand-name">
+                                    <span class="story-brand-ai">AI.</span><span class="story-brand-labs">LABS</span>
+                                </div>
+                                <p class="story-brand-tagline">Building Tomorrow’s AI Innovators.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Contact & Info Section (Mockup Panel 9) -->
+        <section class="footer-contact-section" id="contact">
+            <div class="footer-contact-container">
+                <!-- Header -->
+                <div class="footer-contact-header">
+                    <h2 class="footer-contact-title">We're Here to Help!</h2>
+                    <p class="footer-contact-desc">Reach out to us anytime.</p>
+                    <div class="footer-cta-wrapper">
+                        <a href="book-demo.html" class="cta-demo-btn">
+                            <span>Book a Demo Session</span>
+                            <i class="fa-solid fa-arrow-right cta-btn-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Information Grid -->
+                <div class="footer-contact-grid">
+                    <!-- Card 1: Office Address -->
+                    <a href="https://maps.google.com/?q=Indiabulls+Mega+Mall+Jodhpur" target="_blank" rel="noopener noreferrer" class="footer-contact-card" title="Open in Google Maps">
+                        <div class="footer-card-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h3 class="footer-card-title">Office Address</h3>
+                        <p class="footer-card-text">
+                            T–I, 426 B, 4th Floor, Indiabulls Mega Mall, Jodhpur, Rajasthan
+                        </p>
+                    </a>
+
+                    <!-- Card 2: Contact Number -->
+                    <a href="tel:+917727002970" class="footer-contact-card">
+                        <div class="footer-card-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h3 class="footer-card-title">Contact Number</h3>
+                        <p class="footer-card-text">
+                            +91 7727002970
+                        </p>
+                    </a>
+
+                    <!-- Card 3: Office Email -->
+                    <a href="mailto:aidotlabs1@gmail.com" class="footer-contact-card">
+                        <div class="footer-card-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h3 class="footer-card-title">Office Email</h3>
+                        <p class="footer-card-text">
+                            aidotlabs1@gmail.com
+                        </p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Professional Footer -->
+    <footer class="site-footer">
+        <!-- Main 4-Column Footer -->
+        <div class="footer-main-container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand -->
+                <div class="footer-col footer-col-brand">
+                    <a href="index.html" class="footer-logo-link">
+                        <div class="logo-container">
+                            <div class="logo-image">
+                                <img src="images/logo.png" alt="AI.LABS Logo">
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main"><span class="logo-ai">AI.</span><span class="logo-labs">LABS</span></span>
+                                <span class="logo-sub">Powered by RoboAI Hub</span>
+                            </div>
+                        </div>
+                    </a>
+                    <p class="footer-brand-desc">
+                        Building tomorrow's AI innovators through hands-on learning, real projects and continuous innovation.
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col footer-col-links">
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="student-work.html">Student Work</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#our-labs">Our Labs</a></li>
+                        <li><a href="index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Explore -->
+                <div class="footer-col footer-col-explore">
+                    <h4 class="footer-col-title">Explore</h4>
+                    <ul class="footer-nav-list">
+                        <li><a href="index.html#our-labs">AI Learning Labs</a></li>
+                        <li><a href="student-work.html">Student Projects</a></li>
+                        <li><a href="projects.html">AI &amp; Computer Vision</a></li>
+                        <li><a href="projects.html">IoT &amp; Embedded Systems</a></li>
+                        <li><a href="about.html">Innovation Programs</a></li>
+                        <li><a href="book-demo.html">School Partnerships</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div class="footer-col footer-col-contact">
+                    <h4 class="footer-col-title">Contact</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+917727002970">+91 7727002970</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:aidotlabs1@gmail.com">aidotlabs1@gmail.com</a>
+                        </li>
+                        <li>
+                            <a href="https://maps.google.com/?q=Indiabulls+Mega+Mall+Jodhpur" target="_blank" rel="noopener noreferrer" class="footer-address-link">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>T–I, 426 B, 4th Floor, Indiabulls Mega Mall, Jodhpur, Rajasthan</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="footer-bottom-bar">
+                <p class="footer-copyright-text">
+                    &copy; 2026 AI.LABS. All rights reserved.
+                </p>
+                <div class="footer-bottom-badge">
+                    <span>Powered by RoboAI Hub</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reusable Dynamic Modal -->
+    <div id="package-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-container">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-content">
+                <!-- Left: Package Summary Panel (Dark Navy) -->
+                <div class="modal-summary-panel">
+                    <span id="modal-badge" class="modal-badge">QUOTATION — TIER 1</span>
+                    <h3 id="modal-heading" class="modal-heading">Basic AI LAB</h3>
+                    
+                    <div class="summary-meta-group">
+                        <div class="summary-meta-item">
+                            <span class="meta-label">Investment</span>
+                            <span id="modal-investment" class="meta-value gradient-text">₹2,00,000</span>
+                        </div>
+                        <div class="summary-meta-item">
+                            <span class="meta-label">Students per Session</span>
+                            <span id="modal-students" class="meta-value">8–10 working simultaneously</span>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-benefits-area">
+                        <h4>What Your School Gets</h4>
+                        <ul id="modal-benefits-list" class="modal-benefits-list">
+                            <!-- Populated dynamically -->
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Right: Equipment Table -->
+                <div class="modal-table-panel">
+                    <h4 class="table-heading">Required Lab Infrastructure & Equipment</h4>
+                    <div class="table-wrapper">
+                        <table id="modal-equipment-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 10%;">S.No</th>
+                                    <th style="width: 70%;">Item</th>
+                                    <th style="width: 20%;">Qty</th>
+                                </tr>
+                            </thead>
+                            <tbody id="modal-table-body">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="js/script.js?v=4.7"></script>
+</body>
+</html>
