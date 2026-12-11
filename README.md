@@ -25,6 +25,7 @@ Static website for **AI.LABS** (Powered by RoboAI Hub), showcasing school AI & r
 ├── js/
 │   ├── script.js
 │   └── book-demo.js
+├── images/
 ├── google-apps-script/
 │   └── Code.gs
 ├── GOOGLE_SHEETS_SETUP.md
